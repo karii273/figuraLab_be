@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "name": "Diorama Ataque de titanes",
+    "price": 150000,
+    "stock": 2,
+    "img": "/img/imgProductos/attitans.jpg",
+    "category": "Anime"
+  },
+  {
+    "id": 2,
+    "name": "Cloud - FF",
+    "price": 15000,
+    "stock": 10,
+    "img": "/img/imgProductos/cloud.jpg",
+    "category": "Anime"
+  },
+  {
+    "id": 3,
+    "name": "Espada Link - Tamaño Real",
+    "price": 70000,
+    "stock": 1,
+    "img": "/img/imgProductos/espada.png",
+    "category": "Videojuegos"
+  },
+  {
+    "id": 4,
+    "name": "Figura 1",
+    "price": 10000,
+    "stock": 5,
+    "img": "/img/imgProductos/figura1.png",
+    "category": "+18"
+  },
+  {
+    "id": 5,
+    "name": "Nendoroid - Itachi",
+    "price": 15000,
+    "stock": 5,
+    "img": "/img/imgProductos/itachi.jpg",
+    "category": "Anime"
+  },
+  {
+    "id": 6,
+    "name": "Figura Link - 30CM",
+    "price": 1000,
+    "stock": 5,
+    "img": "/img/imgProductos/link.jpg",
+    "category": "Videojuegos"
+  },
+  {
+    "id": 7,
+    "name": "Figura Naruto",
+    "price": 20000,
+    "stock": 5,
+    "img": "/img/imgProductos/naruto.jpg",
+    "category": "Anime"
+  },
+  {
+    "id": 8,
+    "name": "Figura Poison Ivy",
+    "price": 100000,
+    "stock": 5,
+    "img": "/img/imgProductos/poison.jpg",
+    "category": "Videojuegos"
+  },
+  {
+    "id": 9,
+    "name": "Sanji - One Piece",
+    "price": 2000,
+    "stock": 5,
+    "img": "/img/imgProductos/sanji.jpg",
+    "category": "Anime"
+  },
+  {
+    "id": 10,
+    "name": "Figura Spiderman",
+    "price": 5000,
+    "stock": 5,
+    "img": "/img/imgProductos/spiderman.jpg",
+    "category": "Comics"
+  },
+  {
+    "id": 11,
+    "name": "Nendoroid - Tanjiro Kamado",
+    "price": 20000,
+    "stock": 5,
+    "img": "/img/imgProductos/tanjiro.jpg",
+    "category": "Anime"
+  },
+  {
+    "id": 12,
+    "name": "Trunks - DBZ",
+    "price": 1800000,
+    "stock": 5,
+    "img": "/img/imgProductos/trunks.jpg",
+    "category": "Anime"
+  },
+  {
+    "id": 1764589398010,
+    "name": "asd",
+    "price": 2000,
+    "stock": 500,
+    "img": "/img/reno.png",
+    "category": "+18"
+  }
+]
